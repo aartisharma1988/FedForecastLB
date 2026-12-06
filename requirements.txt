@@ -1,0 +1,9 @@
+# For scripts/verify_tests.py and scripts/make_figures.py
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# Additionally needed to re-run the Colab cells in code/ or notebook/
+torch>=2.0
+numba>=0.58
+datasets>=2.18
+huggingface_hub>=0.22

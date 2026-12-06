@@ -1,0 +1,18 @@
+{
+  "cpu_target_index": 0,
+  "ratio_cv_target0_over_target1": 6.736088559614209e-08,
+  "n_vms": 1250,
+  "n_included": 1110,
+  "global_min": 0.0,
+  "global_max": 59660.756510416664,
+  "start": "2013-08-12 13:40:00",
+  "server_mean_quantiles_5_25_50_75_95": [
+    2e-05,
+    0.00035,
+    0.00163,
+    0.00555,
+    0.1694
+  ],
+  "peak_to_mean_median": 2.90590238571167,
+  "daily_profile_corr_to_global_median": 0.23986399173736572
+}

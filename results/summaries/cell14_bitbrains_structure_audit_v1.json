@@ -1,0 +1,67 @@
+{
+  "repo": "Salesforce/GiftEval",
+  "files": [
+    "bitbrains_fast_storage/5T/data-00000-of-00001.arrow",
+    "bitbrains_fast_storage/5T/dataset_info.json",
+    "bitbrains_fast_storage/5T/state.json",
+    "bitbrains_fast_storage/H/data-00000-of-00001.arrow",
+    "bitbrains_fast_storage/H/dataset_info.json",
+    "bitbrains_fast_storage/H/state.json"
+  ],
+  "subsets": {
+    "5T": {
+      "n_series": 1250,
+      "fields": [
+        "item_id",
+        "start",
+        "target",
+        "past_feat_dynamic_real",
+        "freq"
+      ],
+      "freq": "5T",
+      "start_example": "2013-08-12 13:40:00",
+      "n_variates": [
+        2
+      ],
+      "length_min_median_max": [
+        8640,
+        8640,
+        8640
+      ],
+      "total_missing_values": 975916,
+      "other_fields_example": {
+        "item_id": "fastStorage_860",
+        "start": "2013-08-12 13:40:00",
+        "past_feat_dynamic_real": "[[360708.53125, 441798.40625, 425021.34375, 335544.0, 341136.28125, 355116.53125, 366301.34375, 377485.59375, 436205.593",
+        "freq": "5T"
+      }
+    },
+    "H": {
+      "n_series": 1250,
+      "fields": [
+        "item_id",
+        "start",
+        "target",
+        "past_feat_dynamic_real",
+        "freq"
+      ],
+      "freq": "H",
+      "start_example": "2013-08-12 13:00:00",
+      "n_variates": [
+        2
+      ],
+      "length_min_median_max": [
+        721,
+        721,
+        721
+      ],
+      "total_missing_values": 78046,
+      "other_fields_example": {
+        "item_id": "fastStorage_860",
+        "start": "2013-08-12 13:00:00",
+        "past_feat_dynamic_real": "[[390768.0625, 368165.125, 411272.625, 402185.28125, 387272.25, 383077.84375, 404515.53125, 374223.28125, 349989.5625, 3",
+        "freq": "H"
+      }
+    }
+  }
+}

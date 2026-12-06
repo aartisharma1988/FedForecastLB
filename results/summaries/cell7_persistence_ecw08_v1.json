@@ -1,0 +1,218 @@
+{
+  "reactive_last_hour": {
+    "means": {
+      "node_bias_share_of_mse": 5.82801427905603e-05,
+      "error_lag1_autocorr": 0.24288061174922815,
+      "mean_longest_overload_run_h": 2.44,
+      "max_longest_overload_run_h": 4.666666666666667,
+      "node_hours_backlog_over_1h": 108.33333333333333,
+      "p95_of_hourly_max_drain_s": 8429.28467239715,
+      "spearman_maxdrain_vs_hourly_p95": 0.2481968223347534,
+      "p95": 2901.8087993127397
+    },
+    "per_seed": {
+      "node_bias_share_of_mse": [
+        7.703885057708248e-05,
+        4.299723150325008e-05,
+        5.480434629134834e-05
+      ],
+      "error_lag1_autocorr": [
+        0.24449106065394394,
+        0.2665208325407849,
+        0.2176299420529556
+      ],
+      "mean_longest_overload_run_h": [
+        2.48,
+        2.54,
+        2.3
+      ],
+      "max_longest_overload_run_h": [
+        4,
+        6,
+        4
+      ],
+      "node_hours_backlog_over_1h": [
+        65,
+        129,
+        131
+      ],
+      "p95_of_hourly_max_drain_s": [
+        7796.454783265029,
+        8472.099160574317,
+        9019.300073352102
+      ],
+      "spearman_maxdrain_vs_hourly_p95": [
+        -0.02878385981834258,
+        0.4320794148380356,
+        0.3412949119845672
+      ],
+      "p95": [
+        2752.1930833664956,
+        2985.5160259552476,
+        2967.717288616477
+      ]
+    }
+  },
+  "seasonal_naive_24h": {
+    "means": {
+      "node_bias_share_of_mse": 0.012419923208653927,
+      "error_lag1_autocorr": 0.7462969815609212,
+      "mean_longest_overload_run_h": 6.12,
+      "max_longest_overload_run_h": 15.666666666666666,
+      "node_hours_backlog_over_1h": 514.3333333333334,
+      "p95_of_hourly_max_drain_s": 60362.21163502883,
+      "spearman_maxdrain_vs_hourly_p95": 0.17477292822120408,
+      "p95": 9126.770576163055
+    },
+    "per_seed": {
+      "node_bias_share_of_mse": [
+        0.01135410275310278,
+        0.010745245032012463,
+        0.015160421840846539
+      ],
+      "error_lag1_autocorr": [
+        0.7189456363359861,
+        0.7447805840926819,
+        0.7751647242540958
+      ],
+      "mean_longest_overload_run_h": [
+        6.2,
+        6.24,
+        5.92
+      ],
+      "max_longest_overload_run_h": [
+        14,
+        16,
+        17
+      ],
+      "node_hours_backlog_over_1h": [
+        539,
+        586,
+        418
+      ],
+      "p95_of_hourly_max_drain_s": [
+        34472.66537107555,
+        45470.92419662507,
+        101143.04533738586
+      ],
+      "spearman_maxdrain_vs_hourly_p95": [
+        -0.12460815047021943,
+        0.08887147335423197,
+        0.5600554617795998
+      ],
+      "p95": [
+        10200.495548009232,
+        9444.908583745579,
+        7734.907596734352
+      ]
+    }
+  },
+  "fedavg_ft": {
+    "means": {
+      "node_bias_share_of_mse": 0.11078657954931259,
+      "error_lag1_autocorr": 0.16837232170248626,
+      "mean_longest_overload_run_h": 2.6333333333333333,
+      "max_longest_overload_run_h": 10.333333333333334,
+      "node_hours_backlog_over_1h": 95.33333333333333,
+      "p95_of_hourly_max_drain_s": 15054.035160959143,
+      "spearman_maxdrain_vs_hourly_p95": 0.248712999536537,
+      "p95": 4977.680666322837
+    },
+    "per_seed": {
+      "node_bias_share_of_mse": [
+        0.21824583411216736,
+        0.04686108976602554,
+        0.06725281476974487
+      ],
+      "error_lag1_autocorr": [
+        0.26552922837149023,
+        0.18485945996086214,
+        0.054728276775106374
+      ],
+      "mean_longest_overload_run_h": [
+        2.78,
+        2.86,
+        2.26
+      ],
+      "max_longest_overload_run_h": [
+        11,
+        13,
+        7
+      ],
+      "node_hours_backlog_over_1h": [
+        118,
+        84,
+        84
+      ],
+      "p95_of_hourly_max_drain_s": [
+        19306.29705758325,
+        7531.29302331662,
+        18324.51540197756
+      ],
+      "spearman_maxdrain_vs_hourly_p95": [
+        0.2892331806124909,
+        0.14555794468706693,
+        0.31134787331005315
+      ],
+      "p95": [
+        6287.032429929299,
+        4285.670775799704,
+        4360.338793239509
+      ]
+    }
+  },
+  "oracle": {
+    "means": {
+      "node_bias_share_of_mse": 0.0,
+      "error_lag1_autocorr": NaN,
+      "mean_longest_overload_run_h": 0.0,
+      "max_longest_overload_run_h": 0.0,
+      "node_hours_backlog_over_1h": 0.0,
+      "p95_of_hourly_max_drain_s": 0.0,
+      "spearman_maxdrain_vs_hourly_p95": NaN,
+      "p95": 1638.653938588114
+    },
+    "per_seed": {
+      "node_bias_share_of_mse": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "error_lag1_autocorr": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "mean_longest_overload_run_h": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_longest_overload_run_h": [
+        0,
+        0,
+        0
+      ],
+      "node_hours_backlog_over_1h": [
+        0,
+        0,
+        0
+      ],
+      "p95_of_hourly_max_drain_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spearman_maxdrain_vs_hourly_p95": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "p95": [
+        1596.8215848168475,
+        1662.1004122243717,
+        1657.0398187231222
+      ]
+    }
+  }
+}

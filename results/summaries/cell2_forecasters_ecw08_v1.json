@@ -1,0 +1,52 @@
+{
+  "seasonal_naive_24h": {
+    "mae_per_seed": [
+      0.013065943484887458,
+      0.010808497492896727,
+      0.01123766251110278
+    ],
+    "peak_under_rate": 0.8168580971000327,
+    "peak_under_mag": 0.01170316879963331
+  },
+  "local": {
+    "mae_per_seed": [
+      0.016095870174467564,
+      0.013129448983818293,
+      0.014049604069441557
+    ],
+    "peak_under_rate": NaN,
+    "peak_under_mag": NaN
+  },
+  "central": {
+    "mae_per_seed": [
+      0.009412226732820272,
+      0.008846639189869165,
+      0.006946948589757085
+    ],
+    "peak_under_rate": NaN,
+    "peak_under_mag": NaN
+  },
+  "fedavg": {
+    "mae_per_seed": [
+      0.0181983457878232,
+      0.017446354031562805,
+      0.015393551904708147
+    ],
+    "peak_under_rate": NaN,
+    "peak_under_mag": NaN
+  },
+  "fedavg_ft": {
+    "mae_per_seed": [
+      0.01577574387192726,
+      0.014047420583665371,
+      0.013148661702871323
+    ],
+    "peak_under_rate": NaN,
+    "peak_under_mag": NaN
+  },
+  "pilot_a": {
+    "gain": -0.002619907556525663,
+    "seed_sd": 0.001335192223210215,
+    "pass": false
+  }
+}

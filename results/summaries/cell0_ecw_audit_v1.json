@@ -1,0 +1,84 @@
+{
+  "ECW_08.npy": {
+    "path": "/content/drive/MyDrive/FedForecastLB/data/ecw/ECW_08.npy",
+    "md5": "deed97e3cdfc6290f9f870c4c53c79f5",
+    "shape": [
+      797,
+      720,
+      16
+    ],
+    "expected_shape": [
+      797,
+      720,
+      16
+    ],
+    "shape_matches_readme": true,
+    "dtype": "float64",
+    "nan_total": 0,
+    "bw_min": 0.0,
+    "bw_max": 1.0,
+    "bw_zero_frac": 4.1823504809703055e-05,
+    "servers_constant_bw": 0,
+    "server_mean_quantiles_5_25_50_75_95": [
+      0.0326,
+      0.0589,
+      0.0953,
+      0.1583,
+      0.3515
+    ],
+    "peak_to_mean_median": 2.100870184227722,
+    "hour_range": [
+      0.0,
+      1.0
+    ],
+    "day_range": [
+      0.0,
+      0.9999999999999999
+    ],
+    "week_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "ECW_09.npy": {
+    "path": "/content/drive/MyDrive/FedForecastLB/data/ecw/ECW_09.npy",
+    "md5": "7329c015555673dfe2b90765519d2c02",
+    "shape": [
+      1022,
+      720,
+      16
+    ],
+    "expected_shape": [
+      1022,
+      720,
+      16
+    ],
+    "shape_matches_readme": true,
+    "dtype": "float64",
+    "nan_total": 0,
+    "bw_min": 0.0,
+    "bw_max": 1.0,
+    "bw_zero_frac": 4.0769732550554466e-05,
+    "servers_constant_bw": 0,
+    "server_mean_quantiles_5_25_50_75_95": [
+      0.0187,
+      0.0428,
+      0.0808,
+      0.1272,
+      0.2812
+    ],
+    "peak_to_mean_median": 2.237932491751033,
+    "hour_range": [
+      0.0,
+      1.0
+    ],
+    "day_range": [
+      0.0,
+      0.9999999999999999
+    ],
+    "week_range": [
+      0.0,
+      1.0
+    ]
+  }
+}
